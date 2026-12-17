@@ -4,6 +4,8 @@
 for Apple silicon Macs, on its own hypervisor.
 
 ```bash
+brew tap m-akcan/cove
+brew trust m-akcan/cove     # Homebrew 7 asks you to trust a tap that isn't its own
 brew install m-akcan/cove/cove
 docker context use cove
 ```
