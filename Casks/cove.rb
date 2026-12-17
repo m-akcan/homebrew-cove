@@ -1,11 +1,11 @@
-# Homebrew cask for Cove. scripts/release.sh fills in 0.1.0 and 0549323708e51a7f8c62ccfd43ab9a4f4e21fd2c3e38f33c558e855e7430909d
+# Homebrew cask for Cove. scripts/release.sh fills in 0.2.0 and 1dc2437dc5a62243845e4c2a7cfb035f7c646fe157fdcb8e62b55f543bde8283
 # and writes the result to dist/cove.rb; copy that to Casks/cove.rb in the
 # tap repository (github.com/m-akcan/homebrew-cove). Users then run:
 #   brew tap m-akcan/cove && brew trust m-akcan/cove
 #   brew install m-akcan/cove/cove
 cask "cove" do
-  version "0.1.0"
-  sha256 "0549323708e51a7f8c62ccfd43ab9a4f4e21fd2c3e38f33c558e855e7430909d"
+  version "0.2.0"
+  sha256 "1dc2437dc5a62243845e4c2a7cfb035f7c646fe157fdcb8e62b55f543bde8283"
 
   url "https://github.com/m-akcan/cove/releases/download/v#{version}/Cove-#{version}.dmg"
   name "Cove"
